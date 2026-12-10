@@ -28,7 +28,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        branch: ["getpatched/focal", "getpatched/debian-trixie"]
+        branch: ["getpatched/focal"]
     uses: getpatched/actions/.github/workflows/package-ci.yml@ef3f23009b189a210ecbf2c7f2d6d218abb95adc
     with:
       tooling_ref: ef3f23009b189a210ecbf2c7f2d6d218abb95adc
