@@ -24,6 +24,8 @@ The active Focal C probe checks a bounded overlong-name case and the valid 255-o
 
 ## Sponsorship and licenses
 
+[Package CI](https://github.com/getpatched/packaging-c-ares/actions/workflows/package-ci.yml) builds every configured target in the exact commit pushed to `getpatched/focal`. The workflow verifies installation through a temporary signed APT repository, runs the configured installed checks, and retains build inputs and paired scan evidence. Release verification and publication use the separate Platform workflow.
+
 The active Focal candidate is configured as sponsor-first for 168 hours after sponsor publication. The sponsor entitlement, revocation and promotion flow is not yet validated, so it is not release-eligible and no production binary has been published. All recipe source and patches are public from day one. Every active individual GitHub Sponsors tier is intended to get early binary access; early binaries may be used privately and commercially, but redistribution is prohibited until public promotion. Access ends when GitHub reports sponsorship inactive. GetPatched-authored material is MIT-licensed; c-ares and distribution source notices remain in force. See `LICENSES/GETPATCHED-EARLY-ACCESS-1.2.md`, `LICENSES/upstream-LICENSE.md`, and `LICENSES/debian-source-copyright`.
 
 Builds use each target's exact distribution source archives, not an upstream submodule. Target support is specific to distribution, release and architecture. Adding another release or arm64 requires its own source pin, patch applicability, build, installed regression, scan and APT test.
