@@ -2,6 +2,10 @@
 
 GetPatched maintains selected security backports for distribution packages whose normal security support has ended. This repository contains public source recipes, target-specific patches and bounded regression inputs. It does not contain a forked copy of c-ares; builds fetch the pinned distribution source package and retain its packaging and existing patches.
 
+Package CI tests the target distribution and architecture in Linux containers. The containers share the runner kernel. This recipe has no kernel-specific test matrix. [GetPatched support scope](https://github.com/getpatched/platform/blob/main/docs/project-policies.md#support-scope)
+
+[Package manifest](package-manifest.json) · [Patch metadata](patches/metadata.json)
+
 ## Targets
 
 | Target | Base source | GetPatched version | Runtime binary | Patch | State |
