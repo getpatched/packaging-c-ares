@@ -13,7 +13,8 @@
         "-DCARES_STATIC=ON",
         "-DCARES_SHARED=OFF"
       ],
-      "timeoutSeconds": 600
+      "timeoutSeconds": 600,
+      "setup": true
     },
     {
       "name": "Build c-ares unit tests",
@@ -24,7 +25,8 @@
         "--target",
         "arestest"
       ],
-      "timeoutSeconds": 600
+      "timeoutSeconds": 600,
+      "setup": true
     },
     {
       "name": "c-ares library initialization",
